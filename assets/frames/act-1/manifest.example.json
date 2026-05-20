@@ -1,0 +1,11 @@
+{
+  "slug": "act-1",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "frames": [
+    "assets/frames/act-1/frame-0001.jpg",
+    "assets/frames/act-1/frame-0002.jpg"
+  ],
+  "_comment": "Renombra a manifest.json tras extraer frames con scripts/extract-story-frames.ps1. Cambia mediaMode a 'frames' en js/story-scrollytelling.js para ese acto."
+}
